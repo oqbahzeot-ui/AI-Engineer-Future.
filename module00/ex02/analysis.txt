@@ -1,0 +1,179 @@
+1. NOTICE PERIOD IN THE LEASE
+
+Article 6.1 of the tenancy agreement requires a standard
+notice period of three (3) months.
+
+Notice must be given by recorded delivery with acknowledgement
+of receipt, by bailiff's notice, or delivered by hand against
+a signed receipt.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+
+- Reason(s):
+
+  1. The rented flat is located in Light City (Ursa Minor Beta),
+     which is officially listed as a high-demand rental area.
+     This independently qualifies the tenant for a reduced
+     notice period of one month.
+
+  2. The employer, Lumio, is relocating to Magrathea in five
+     weeks. This provides an additional ground for eligibility
+     if the tenant is personally relocated by the employer.
+
+- Article(s) of the Housing Code:
+
+  Article L-210:
+  "Its provisions are mandatory: no contract may depart from
+  them to the detriment of the tenant."
+
+  Article L-212:
+  "The tenant may give notice at any time. The tenant must then
+  respect a notice period of three months, except in the cases
+  provided for in Article L-213."
+
+  Article L-213 (1°):
+  "the home is located in a high-demand rental area, as listed
+  in the appendix to this title;"
+
+  Article L-213 (2°):
+  "the tenant gets a first job, is relocated by their employer,
+  loses their job, or finds a new job after losing one;"
+
+  The appendix explicitly lists Light City (Ursa Minor Beta)
+  as a high-demand rental area.
+
+  Article L-213 also requires supporting evidence:
+
+  "A tenant who claims a reduced notice period must state the
+  reason in their notice letter and provide proof of it when
+  sending the letter. Otherwise, the three-month notice period
+  applies."
+
+  Suggested supporting evidence:
+
+  - A copy of the tenancy agreement confirming the address.
+  - A copy of the Housing Code appendix listing Light City.
+  - An employer's letter confirming the tenant's personal
+    relocation to Magrathea, if applicable.
+
+  The Housing Code does not prescribe specific documentary
+  formats. These documents are suggested forms of evidence.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today.
+- Estimated receipt by the landlord: in 3 days.
+- Earliest possible departure: in approximately 34 days,
+  or 4 weeks and 6 days, assuming a three-day delivery
+  period and a 31-day calendar month.
+- Compatible with the move in 5 weeks: yes, under the
+  stated assumptions.
+- Explanation:
+
+  Article L-214 states:
+
+  "The notice period starts on the day the landlord RECEIVES
+  the notice letter."
+
+  Article L-213 reduces the applicable notice period to
+  one month, provided the tenant states and proves eligibility.
+
+  Article L-215 states:
+
+  "The tenant only owes rent and charges for the duration of
+  the notice period, unless the home is occupied before the
+  end of the notice period by a new tenant, with the landlord's
+  agreement."
+
+  Calculation:
+
+  - Letter sent: Day 0 (today).
+  - Estimated receipt: Day 3.
+  - Estimated notice period: 31 days.
+  - Estimated end of notice period: Day 34.
+  - Planned relocation: Day 35 (5 weeks).
+  - Estimated time remaining before relocation: 1 day.
+
+  Assumptions:
+
+  - Delivery takes three days. Neither document specifies
+    a delivery timeframe.
+
+  - For estimation purposes, one calendar month is assumed
+    to contain 31 days. The Housing Code does not specify
+    the exact counting convention or the length of a month
+    in the fictional galactic calendar.
+
+  - The employer's relocation takes place exactly five
+    weeks (35 days) from today.
+
+  - The tenant submits valid supporting evidence with the
+    notice letter.
+
+  Under the 31-day assumption, if delivery takes more than
+  four days, the notice period would extend beyond the
+  planned relocation date.
+
+  Alternatively, the tenant can deliver the notice letter
+  by hand today against a signed receipt. In this case,
+  the notice period begins immediately and ends one calendar
+  month later, approximately on Day 31 under the same
+  assumption.
+
+  Hand delivery is therefore the earliest available option,
+  provided the landlord accepts the letter and signs
+  the receipt.
+
+  The actual departure date depends on the date of receipt,
+  the applicable calendar-month calculation and compliance
+  with Article L-213.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 - Method of payment | Requires rent to be paid exclusively by direct debit. | Article L-220 (a) |
+| Article 4.2 - Late payment | Automatically imposes a penalty of 10% of the rent per week of delay. | Article L-220 (b) |
+| Article 7.3 - Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE. | Article L-220 (d) |
+| Article 7.5 - Pets | Strictly prohibits keeping any pet whatsoever in the home. | Article L-220 (c) |
+
+Reasons these clauses are forbidden:
+
+- Article L-220 (a) prohibits compulsory direct debit payments.
+
+- Article L-220 (b) prohibits penalties or fines for late
+  payment of rent or charges.
+
+- Article L-220 (d) prohibits requiring tenants to use an
+  insurer chosen by the landlord.
+
+- Article L-220 (c) prohibits blanket bans on pets, except
+  for species classified as dangerous.
+
+Legal consequence:
+
+Article L-220 explicitly states:
+
+"A clause deemed unwritten has no effect: the rest of the
+contract continues to apply."
+
+Consequently, all four identified clauses are deemed unwritten
+and have no legal effect. The remaining tenancy agreement
+continues to apply, subject to the mandatory provisions of
+the Housing Code.
+
+Article L-220 (e) also prohibits charging tenants for drawing
+up an inventory of fixtures when it is carried out by the
+landlord. However, Section VIII of the tenancy agreement does
+not impose such a charge. Therefore, no violation of this
+subsection has been established.
+
+The three-month notice requirement in Article 6.1 is not
+itself a forbidden clause under Article L-220, but it cannot
+override the statutory entitlement to reduced notice under
+Articles L-210, L-212 and L-213.

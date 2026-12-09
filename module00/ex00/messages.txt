@@ -1,0 +1,43 @@
+MESSAGE 1
+
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: asking me to specify the request from my boss, situation, and language
+
+
+- Improved prompt:I’m a project manager at B company , and I’m planning to relocate to City  in five weeks. Write a short, professional email in English to my manager, A. Ask him to confirm the exact date and time of the company’s move, explain what employees need to prepare beforehand, and clarify which relocation expenses  company will cover. 
+
+- Result: better result-more specified -a true email - 
+- What made the difference: the setting , the role ,  and the goal 
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea 
+- Result: gave differnt ideas in general and a piece of advice of t: chicken shawarma wraps with homemade garlic sauce. Ready in around 25 minutes.
+
+- Improved prompt: Suggest one quick, kid-friendly dinner for a family of four, including two children. We’re busy packing for a move, so the meal should take no more than 25 minutes, use common ingredients, and require minimal cleanup. Use no peanuts or tree nuts, and flag any packaged ingredients whose labels should be checked for possible cross-contact. Include ingredient quantities for four servings and simple cooking steps.
+
+Result: It gave a quick, kid-friendly, one-pan dinner recipe for a family of four, including ingredient quantities, simple cooking instructions, preparation time, and allergy precautions. It also highlighted packaged ingredients that should be checked for possible peanut or tree nut cross-contact.
+
+- What made the difference: the setting , the role ,  the numbers and the details as well as the limitations 
+
+
+MESSAGE 3 
+
+
+- Tool used: ChatGPT
+- Original prompt:Explain pension 
+- Result: General definition and one example followed by arabic-english terms 
+
+
+- Improved prompt:  My nine-year-old asked why their grandmother doesn’t go to work anymore. Explain retirement and pensions in simple English, as if I were speaking directly to my child. Describe what a pension is and how it helps people pay for everyday things after they retire. Use one example a child can relate to and keep the explanation to four or five short sentences.
+
+
+
+- Result: explained it for the specific audience I asked for in away that suits the goal behind and adapted example 
+
+
+
+- What made the difference: audience , define settings , the adaptation I need 
+
+
