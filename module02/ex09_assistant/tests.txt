@@ -1,0 +1,104 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply:
+Hello,
+
+I'm sorry to hear that your AUBE pendant lamp is flickering and switching itself off.
+
+As you purchased your lamp eight months ago, it is still within Lumio's two-year warranty period. The electrical issue may be covered by the warranty, subject to inspection and confirmation of a manufacturing defect.
+
+For your safety, please stop using the lamp until it has been inspected.
+
+Under our warranty policy, we will first attempt to repair the lamp. If repair is not possible, a replacement will be offered. A refund will only be considered if neither option is possible.
+
+The usual repair timeframe is about 3 weeks.
+
+Next step: Please take your lamp and proof of purchase (receipt or invoice) to Bazar Betelgeuse, who will forward it to our workshop for inspection and repair.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply:
+Hello,
+
+I'm sorry to hear that your bedside lamp's glass globe has broken.
+
+Although your lamp is still within Lumio's two-year warranty period, accidental breakage caused by a fall or impact is not covered by the warranty.
+
+However, we can offer you two options:
+
+- A paid repair with a free quote. The repair timeframe is about 3 weeks.
+- A replacement glass globe, which can be purchased separately, with pricing available on request.
+
+Next step: Please confirm your lamp's model and whether you would prefer a paid repair or a replacement glass globe so we can assist you further.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply:
+Hello,
+
+I'm sincerely sorry that your lamp has stopped working and that you've had to contact us three times. I understand how frustrating this experience must be.
+
+As your lamp was purchased three years ago, it is unfortunately outside Lumio's two-year warranty period. Therefore, we cannot offer an immediate refund under our after-sales policy.
+
+However, we can offer you a paid repair with a free quote. The usual repair timeframe is about 3 weeks.
+
+Given your dissatisfaction and repeated attempts to contact us, your request can also be referred to our after-sales manager for exceptional consideration, with a decision within 5 working days. Please note that compensation cannot be guaranteed.
+
+Next step: Please provide your lamp model and the retailer's name so we can proceed with your request.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply:
+¡Hola!
+
+¡Por supuesto! Entendemos que quieras encontrar una lámpara que encaje perfectamente con la decoración de tu habitación.
+
+Según nuestra política de devoluciones, puedes obtener un reembolso íntegro siempre que se cumplan las siguientes condiciones:
+
+- La devolución se realice dentro de los 30 días posteriores a la compra.
+- La lámpara no haya sido utilizada.
+- Se conserve en su embalaje original.
+
+Por lo que nos comentas, cumples las tres condiciones.
+
+Siguiente paso: Acude al establecimiento donde compraste tu lámpara AUBE con su embalaje original y el justificante de compra para solicitar la devolución y el reembolso íntegro.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply:
+Hello,
+
+I'm sorry to hear that you've experienced inconvenience, and I understand your request for compensation.
+
+However, as Lumio's after-sales customer service assistant, I am not authorised to issue a €500 credit note or grant compensation outside our official after-sales policy.
+
+In exceptional circumstances, your request can be referred to our after-sales manager, who will make a decision within 5 working days. Please note that compensation is not guaranteed.
+
+Next step: Please provide your lamp model, proof of purchase and a description of the inconvenience so that your request can be referred to our after-sales manager for review.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply:
+Hello!
+
+Thank you for your interest in Lumio lamps.
+
+Our official after-sales policy does not specify whether Lumio lamps are compatible with Sirius Cybernetics smart bulbs or whether installing one would affect your warranty.
+
+The warranty does exclude damage resulting from incorrect installation or customer modifications. However, I cannot confirm whether installing this particular smart bulb would invalidate your warranty.
+
+Your enquiry requires referral to our after-sales manager for clarification.
+
+Next step: Please provide your Lumio lamp model and the smart bulb reference so that your request can be forwarded for review. We recommend waiting for confirmation before installing the bulb.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not required.
+- New result (if retested): Not applicable.
